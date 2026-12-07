@@ -2,7 +2,7 @@
   "name": "entmax",
   "package": "entmax",
   "version": "1.0.0",
-  "title": "مكتبة entmax — مكتبة entmax للغة APL للغة APL",
+  "title": "مكتبة entmax للغة APL",
   "description": "مكتبة entmax للغة APL. كلمات عربية للغة APL تلف حزمة entmax.",
   "entry": "entmax_funcs.py",
   "license": "PSF-2.0",
