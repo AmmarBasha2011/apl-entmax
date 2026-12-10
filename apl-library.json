@@ -1,20 +1,20 @@
 {
-  "name": "entmax",
-  "package": "entmax",
-  "version": "1.0.0",
-  "title": "مكتبة entmax للغة APL",
-  "description": "مكتبة entmax للغة APL. كلمات عربية للغة APL تلف حزمة entmax.",
-  "entry": "entmax_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "entmax"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "entmax"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-entmax"
+ "name": "entmax",
+ "package": "entmax",
+ "version": "1.0.0",
+ "title": "مكتبة entmax للغة APL",
+ "description": "بدائل متفرّقة لدالة softmax بأسماء عربية: تفعيل Sparsemax وحساب خسارته.",
+ "entry": "entmax_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "entmax"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "entmax"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-entmax"
 }
